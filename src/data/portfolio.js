@@ -10,7 +10,7 @@ export const IDENTITY = {
   portraitSrc: '/images/profile/profile.webp',
   portraitAlt: 'Portrait of Habib Al Farizi',
   // TODO: Paste your Google Drive CV/Resume link below (e.g. 'https://drive.google.com/file/d/.../view')
-  resumeUrl: 'https://drive.google.com/file/d/1Qn6i5Sr7W1iA_gc3TGpa__xKG90NJM59/view',
+  resumeUrl: 'https://drive.google.com/file/d/1B8QCyR0UXSA9Iq-m_y8IF-UtlSgHvMUl/view?usp=sharing',
   // TODO: Paste your real profile URLs below when ready; empty links are hidden automatically
   githubUrl: 'https://github.com/habibalfrz',
   linkedinUrl: 'https://www.linkedin.com/in/habibalfrz/',
